@@ -1,0 +1,15 @@
+diff --git a/src/xer/enc.rs b/src/xer/enc.rs
+index 0000000..0000000 100644
+--- a/src/xer/enc.rs
++++ b/src/xer/enc.rs
+@@ -670,8 +670,8 @@ impl crate::Encoder<'_> for Encoder {
+                 identifier.0.ok_or(XerEncodeErrorKind::MissingIdentifier)?,
+             )),
+         };
+         if self.entering_list_item_type {
+-            self.set_entering_list_item_type(false);
+             encode_fn(self)?;
++            self.set_entering_list_item_type(false);
+             Ok(())
+         } else {
+             self.write_start_element(&xml_tag)?;
